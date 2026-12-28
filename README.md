@@ -21,8 +21,8 @@ Building fast, reliable web platforms and cross-platform mobile apps with **Type
     <td width="58%" valign="middle">
       <h3>About Me</h3>
       <ul>
+        <li>📄 <strong>Summary:</strong> Full-stack &amp; mobile engineer experienced in MERN, Next.js, React Native, Expo, and TypeScript—building scalable APIs, clean UIs, and store-ready releases.</li>
         <li>🚀 <strong>Portfolio:</strong> <a href="https://ravishukla21.github.io/">ravishukla21.github.io</a></li>
-        <li>💼 <strong>Production Work:</strong> <strong>DPSWT</strong> (full-stack welfare &amp; admin portal), <strong>DriveLuxury</strong> (React Native &amp; Expo booking apps), <strong>TriFit.life</strong> (Next.js + React Native wellness app)</li>
         <li>🧠 <strong>Exploring:</strong> Agentic AI workflows, native iOS/Android release pipelines, and sub-second web performance</li>
         <li>📫 <strong>Contact:</strong> <code>ravi21.434@gmail.com</code></li>
       </ul>
