@@ -71,13 +71,41 @@ Building fast, reliable web platforms and cross-platform mobile apps with **Type
 ## GitHub Activity
 
 <div align="center">
+
+  <!-- <a href="https://github.com/ravishukla21">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=ravishukla21&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+      alt="Ravi Shukla GitHub Stats"
+      width="48%"
+    />
+  </a>
+  <a href="https://github.com/ravishukla21?tab=repositories">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravishukla21&layout=compact&theme=tokyonight&hide_border=true"
+      alt="Ravi Shukla Top Languages"
+      width="48%"
+    />
+  </a> -->
+
+  <br /><br />
+
+  <!-- Streak stats: herokuapp.com is retired; use streak-stats.demolab.com if available, or keep the buttons below -->
+  <a href="https://github.com/ravishukla21">
+    <img
+      src="https://streak-stats.demolab.com/?user=ravishukla21&theme=tokyonight&hide_border=true"
+      alt="Ravi Shukla GitHub Streak"
+      width="65%"
+    />
+  </a>
+
+  <br /><br />
+
+  <!-- Always-reliable fallback links (never break even if third-party SVG hosts rate-limit) -->
   <a href="https://github.com/ravishukla21">
     <img src="https://img.shields.io/badge/GitHub%20Profile-ravishukla21-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
   </a>
   <a href="https://github.com/ravishukla21?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-View%20All-00FFA2?style=for-the-badge&logo=git&logoColor=black" alt="Repositories" />
   </a>
-  <a href="https://ravishukla21.github.io/#github-stats">
-    <img src="https://img.shields.io/badge/Contribution%20Calendar-Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Contribution Calendar" />
-  </a>
+
 </div>
